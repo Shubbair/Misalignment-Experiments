@@ -8,10 +8,8 @@ Each one solve part of the puzzle , We need to  :
 I have to hypothesis about:
 
 1. Superposition : caused by high precision(floating points)
-2. Alignemnt is langauge-specific : alignment is different from language to another
-
-and the code are avaialable here :
-
+   Code : 
+3. Alignemnt is langauge-specific : alignment is different from language to another
 
 
 Code writting with Vibe Coding
