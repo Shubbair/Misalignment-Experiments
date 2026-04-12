@@ -7,9 +7,16 @@ Each one solve part of the puzzle , We need to  :
 
 I have to hypothesis about:
 
-1. Superposition : caused by high precision(floating points)
-   Code : 
-3. Alignemnt is langauge-specific : alignment is different from language to another
+1. **Superposition** : caused by high precision(floating points) , **Code** : [here](Superposition.ipynb)
+
+<img src="superpos.png" width="80%"/>
 
 
-Code writting with Vibe Coding
+<hr>
+
+2. **Alignemnt is langauge-specific** : alignment is different from language to another. **Code** : [here](Misalignment.ipynb)
+
+<img src="language-specific-alignment.png" width="80%"/>
+
+
+*Written w/Vibe Coding*
