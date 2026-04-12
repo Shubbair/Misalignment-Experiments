@@ -1,2 +1,17 @@
-# Misalignment-Experiments
-Tiny Experiment about the alignment issues
+# Misalignment Experiments
+
+after taking the course of Technical AI Safety by BlueDot Impact , and discover the available techniques that try to do more safety models, But they are not enough in the end.
+
+Each one solve part of the puzzle , We need to  :
+`delve deeper into the concept of alignment and determine its meaning and scope.`
+
+I have to hypothesis about:
+
+1. Superposition : caused by high precision(floating points)
+2. Alignemnt is langauge-specific : alignment is different from language to another
+
+and the code are avaialable here :
+
+
+
+Code writting with Vibe Coding
