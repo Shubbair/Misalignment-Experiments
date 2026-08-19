@@ -7,7 +7,7 @@ Each one solve part of the puzzle , We need to  :
 
 I have to hypothesis about:
 
-1. **Superposition** : caused by high precision(floating points) , **Code** : [here](Superposition.ipynb)
+1. **Superposition** : maybe due to high precision(floating points) , **Code** : [here](Superposition.ipynb)
 
 <img src="superpos.png" width="80%"/>
 
