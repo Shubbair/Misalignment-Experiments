@@ -18,5 +18,3 @@ I have to hypothesis about:
 
 <img src="language-specific-alignment.png" width="80%"/>
 
-
-*Written w/Vibe Coding*
